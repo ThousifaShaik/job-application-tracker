@@ -32,3 +32,8 @@ The starting code and setup guidance came from Claude (an AI assistant). I ran t
 
 ### Code0 task 1: Understanding the API
 I asked Code0 to explain routes.js. It could not find the file, so I pasted the code. It explained the four APIs. I checked Job.js and found that its example status "open" is invalid. Allowed values are Applied, Interview, Offer and Rejected.
+### Code0 task 2: Delete confirmation
+I asked Code0 to ask for confirmation before deleting a job. It added window.confirm in App.jsx. I checked the change in the code and tested it in the app: Cancel kept the job and OK deleted it.
+
+### Code0 task 3: Testing empty input
+I asked Code0 what happens if the company is only spaces. It explained that Mongoose trims the value and rejects it. I tested this in the app: the error "Company is required" appeared and no job was added.
