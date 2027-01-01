@@ -74,7 +74,7 @@ export default function App() {
           <li key={job._id} className={job.status}>
             <span><b>{job.company}</b><br />{job.role}, {job.status}</span>
             <button onClick={() => { setEditId(job._id); setForm({ company: job.company, role: job.role, status: job.status }); }}>Edit</button>
-            <button onClick={() => run(async () => { await api(`/${job._id}`, "DELETE"); if (editId === job._id) reset(); })}>Delete</button>
+            <button onClick={() => { if (window.confirm("Delete this job?")) run(async () => { await api(`/${job._id}`, "DELETE"); if (editId === job._id) reset(); }); }}>Delete</button>
           </li>
         ))}
       </ul>
