@@ -24,7 +24,8 @@ Needs Node.js 20.6+ and MongoDB (local or Atlas).
 No login (everyone sees the same data), no pagination, no automated tests.
 
 ## Screenshots
-(add here)
+<img width="1837" height="883" alt="Screenshot 2027-01-01 125104" src="https://github.com/user-attachments/assets/e112f218-4fb0-4180-a588-083f1e2ef90a" />
+
 
 ## AI development experience
 (add the AI tools actually used, and 3-5 real Code0 tasks: what was asked, what I verified, outcome)
