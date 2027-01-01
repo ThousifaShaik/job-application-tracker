@@ -28,4 +28,7 @@ No login (everyone sees the same data), no pagination, no automated tests.
 
 
 ## AI development experience
-(add the AI tools actually used, and 3-5 real Code0 tasks: what was asked, what I verified, outcome)
+The starting code and setup guidance came from Claude (an AI assistant). I ran the app locally and used Code0 (CodeZero) to understand it.
+
+### Code0 task 1: Understanding the API
+I asked Code0 to explain routes.js. It could not find the file, so I pasted the code. It explained the four APIs. I checked Job.js and found that its example status "open" is invalid. Allowed values are Applied, Interview, Offer and Rejected.
